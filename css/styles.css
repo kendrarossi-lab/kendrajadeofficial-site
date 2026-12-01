@@ -418,3 +418,13 @@ picture {
     font-size: 1.45rem;
   }
 }
+
+.tracklist {
+  margin: 0.5rem 0 0;
+  padding-left: 1.5rem;
+  line-height: 1.7;
+}
+.tracklist .explicit {
+  font-size: 0.85em;
+  opacity: 0.8;
+}
