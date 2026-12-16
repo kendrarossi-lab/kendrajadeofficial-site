@@ -428,3 +428,14 @@ picture {
   font-size: 0.85em;
   opacity: 0.8;
 }
+
+/* Email signup form (prepared Dec 16, 2026) */
+.kj-signup { margin: 1rem 0; }
+.kj-signup label { display: block; margin-bottom: 0.4rem; }
+.kj-signup-row { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.kj-signup input { flex: 1 1 16rem; padding: 0.7rem 0.8rem; font: inherit; border: 1px solid #fff; background: #000; color: #fff; }
+.kj-signup-btn { font: inherit; cursor: pointer; background: #fff; color: #000; border: 1px solid #fff; padding: 0.7rem 1.2rem; }
+.kj-signup-btn:hover { background: #000; color: #fff; }
+.kj-signup-thanks { display: none; }
+.kj-signup.is-sent .kj-signup-row, .kj-signup.is-sent label, .kj-signup.is-sent .kj-signup-fine { display: none; }
+.kj-signup.is-sent .kj-signup-thanks { display: block; }
