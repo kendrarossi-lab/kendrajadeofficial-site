@@ -1,6 +1,6 @@
 # Kendra Jade (kendrajadeofficial.com)
 
-Static website for Speak No Evil, the novel and soundtrack album by Kendra Jade, published by Krossi Culture. Both release Friday, January 15, 2027.
+Static website for Speak No Evil, the novel and soundtrack album by Kendra Jade, published by Krossi Culture. Both are coming soon.
 
 This folder is plain HTML and CSS. There is no build step and nothing here requires a paid plan.
 
